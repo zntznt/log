@@ -1,0 +1,12 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE_TITLE, SITE_DESCRIPTION } from "../consts";
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+  <h1>{SITE_TITLE}</h1>
+  <p>{SITE_DESCRIPTION}</p>
+  <p><a href={`${base}blog/`}>Read the blog &rarr;</a></p>
+</BaseLayout>
